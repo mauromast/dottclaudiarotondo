@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mauromast.github.io/dottclaudiarotondo/sitemap.xml
