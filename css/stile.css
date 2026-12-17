@@ -382,3 +382,16 @@ section[id],#indice{scroll-margin-top:100px}
 .foto-profilo figcaption{position:absolute;left:0;right:0;bottom:0;padding:2.2rem 1.3rem 1rem;background:linear-gradient(180deg,rgba(0,71,47,0),rgba(0,71,47,.85));color:#fff;font-family:var(--font-firma);font-size:1.7rem;line-height:1.1}
 .foto-profilo figcaption span{display:block;font-family:var(--font-testo);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-top:.3rem;opacity:.9}
 @media (max-width:900px){.colonna-foto{max-width:420px;margin-inline:auto;width:100%;order:-1}}
+
+/* ---------- Variante home con foto intera (prova-home-foto-intera.html) ---------- */
+.hero-foto-intera .foto-intera{position:relative;width:min(100%,400px);margin-inline:auto}
+.hero-foto-intera .foto-intera::before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:28px;background:linear-gradient(160deg,var(--verde-chiaro),var(--verde));opacity:.18}
+.hero-foto-intera .foto-intera picture{position:relative;display:block;border-radius:28px;overflow:hidden;box-shadow:var(--ombra);border:6px solid #fff;background:#fff}
+.hero-foto-intera .foto-intera img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.hero-foto-intera .hero-badge.b1{top:8%;left:-6%}
+.hero-foto-intera .hero-badge.b2{bottom:8%;right:-6%}
+@media (max-width:900px){
+  .hero-foto-intera{order:0!important}
+  .hero-foto-intera .foto-intera{width:min(100% - 14px,340px);margin:.5rem auto 0 0}
+  .hero-foto-intera .foto-intera::before{inset:12px -12px -12px 12px}
+}
